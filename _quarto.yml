@@ -47,9 +47,6 @@ website:
         href: https://twitter.com/binpengwalker
   page-footer:
     left: "Copyright 2026 Peng Bin"
-    right:
-      - text: GitHub
-        href: https://github.com/pengbin2015
 
 format:
   html:
