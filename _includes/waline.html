@@ -1,0 +1,44 @@
+<!-- Waline comments: load only on individual posts and notes. -->
+<script type="module">
+  const path = window.location.pathname;
+  const isArticle = /^\/(notes|posts)\/.+\.html$/.test(path) &&
+    !path.endsWith('/index.html');
+  const main = document.querySelector('main#quarto-document-content');
+  if (isArticle && main) {
+    const section = document.createElement('section');
+    section.id = 'article-comments';
+    section.style.marginTop = '3rem';
+    section.setAttribute('aria-label', 'Comments');
+    const heading = document.createElement('h2');
+    heading.textContent = 'Join the discussion';
+    const intro = document.createElement('p');
+    intro.textContent = 'Questions and feedback are welcome. No account is required; comments are moderated.';
+    const widget = document.createElement('div');
+    widget.id = 'waline';
+    section.append(heading, intro, widget);
+    main.append(section);
+    const css = document.createElement('link');
+    css.rel = 'stylesheet';
+    css.href = 'https://cdn.jsdelivr.net/npm/@waline/client@3.1.3/dist/waline.css';
+    document.head.append(css);
+    try {
+      const { init } = await import('https://cdn.jsdelivr.net/npm/@waline/client@3.1.3/dist/waline.js');
+      init({
+        el: '#waline',
+        serverURL: 'https://waline-comment-eta.vercel.app',
+        path,
+        lang: 'en',
+        dark: 'body.quarto-dark',
+        login: 'enable',
+        meta: ['nick', 'mail'],
+        requiredMeta: ['nick'],
+        imageUploader: false,
+        reaction: true,
+        pageview: false,
+      });
+    } catch (error) {
+      widget.textContent = 'Comments are temporarily unavailable.';
+      console.error('Waline initialization failed', error);
+    }
+  }
+</script>
