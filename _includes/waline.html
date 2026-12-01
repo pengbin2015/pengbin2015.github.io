@@ -1,10 +1,13 @@
 <!-- Waline comments: individual articles and selected overview pages. -->
 <script type="module">
-  const path = window.location.pathname;
+  const pathname = window.location.pathname;
+  // Quarto posts commonly use posts/<slug>/index.qmd, published as index.html.
+  // Treat directory URLs and explicit index.html URLs as the same discussion.
+  const path = pathname.endsWith('/') ? `${pathname}index.html` : pathname;
   const isArticle = /^\/(notes|posts|research|teaching)\/.+\.html$/.test(path) &&
-    !path.endsWith('/index.html');
+    !/^\/(notes|posts|research|teaching)\/index\.html$/.test(path);
   const isOverview = ['/writing.html', '/research.html', '/teaching.html'].includes(path);
-  const main = document.querySelector('main#quarto-document-content');
+  const main = document.querySelector('#quarto-document-content') || document.querySelector('main');
   if ((isArticle || isOverview) && main) {
     const section = document.createElement('section');
     section.id = 'article-comments';
