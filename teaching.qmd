@@ -1,4 +1,8 @@
 ---
 title: "Teaching"
-description: "Teaching materials, workshops, and course notes on software and AI engineering."
+description: "Teaching articles, materials, workshops, and course notes on software and AI engineering."
 ---
+
+## Articles
+
+- [Teaching in the AI Era: 11 Principles of Effective Instruction](teaching/ai-era-instruction/index.qmd) — An adaptation of Rosenshine's principles for classrooms where students learn with AI.

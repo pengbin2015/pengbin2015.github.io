@@ -6,6 +6,7 @@ project:
     - "notes/**/*.qmd"
     - "notes/**/*.md"
     - "posts/**/*.qmd"
+    - "teaching/**/*.qmd"
 
 website:
   title: "Peng Bin"

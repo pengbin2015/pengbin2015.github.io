@@ -1,0 +1,295 @@
+---
+title: "Teaching in the AI Era: 11 Principles of Effective Instruction"
+subtitle: "Revisiting Rosenshine’s Principles of Instruction for a generation of students learning with AI."
+description: "Eleven proposed adaptations of Rosenshine's teaching principles, with examples of how to guide AI use and assess what students learn."
+date: 2026-12-02
+author: "Peng Bin"
+categories:
+  - Teaching
+  - AI in Education
+---
+
+## When completing a task is no longer evidence of learning
+
+As a university lecturer teaching software engineering and artificial intelligence, I face an increasingly interesting challenge: how do I know whether my students are actually learning when AI can complete much of their work?
+
+Consider a programming exercise. A student uses an AI coding agent to implement a feature, generate unit tests and fix errors. The application works, and all the tests pass.
+
+But does the student understand the implementation? Can they identify a design flaw, explain why a particular approach was chosen, or adapt the solution when the requirements change?
+
+There is a difference between completing a task and learning from it.
+
+While reflecting on my teaching practices, I revisited Barak Rosenshine's 2012 article, [Principles of Instruction: Research-Based Strategies That All Teachers Should Know](https://www.aft.org/sites/default/files/Rosenshine.pdf).
+
+His ten principles draw on research in cognitive science, classroom practices and instructional support. They offer practical guidance on how teachers can help students acquire, retain and apply knowledge.
+
+I find these principles highly relevant today. However, they were developed before students had access to AI assistants capable of explaining concepts, solving problems and generating complete solutions on demand.
+
+What would these principles look like if we reconsidered them for today's learning environment?
+
+I propose eleven principles that retain Rosenshine's foundations while addressing the opportunities and challenges introduced by AI.
+
+## 1. Start with independent retrieval, then use AI to reinforce learning
+
+*Original principle: Begin a lesson with a short review of previous learning.*
+
+Reviewing previous learning helps students strengthen their memory and connect existing knowledge with new concepts.
+
+AI can make reviewing easier, but asking a chatbot to summarise yesterday's lesson is not the same as recalling what we learned yesterday.
+
+Before introducing decision trees in a machine learning class, for example, I could ask students to answer three questions:
+
+- Why do we separate training and test data?
+- What is overfitting?
+- When can accuracy be a misleading evaluation metric?
+
+Students first answer independently. They can then use AI to clarify misconceptions or explore alternative explanations.
+
+The sequence matters. Retrieving knowledge exercises memory; reading an AI-generated explanation provides additional support.
+
+Let students recall before they consult.
+
+## 2. Introduce new material in small steps and control AI assistance
+
+*Original principle: Present new material in small steps with student practice after each step.*
+
+Human working memory has limitations. AI has not changed that.
+
+If anything, AI coding agents can make cognitive overload worse. A single prompt can generate hundreds of lines of code, introduce unfamiliar design patterns and modify multiple files.
+
+For an experienced developer, this can be a productivity gain. For a beginner, it can be overwhelming.
+
+Instead of asking students to use an agent to build an entire application, I would break the exercise into smaller stages: understand the existing application, define a requirement, implement a small change, inspect the generated code and verify its behaviour.
+
+Each stage creates an opportunity to learn before moving forward.
+
+Manage not only how much we teach at once, but also how much work students delegate to AI at once.
+
+## 3. Ask questions that reveal reasoning, not just answers
+
+*Original principle: Ask a large number of questions and check the responses of all students.*
+
+AI makes obtaining a correct answer relatively easy. Asking students to explain how they arrived at that answer becomes increasingly important.
+
+In a software architecture class, rather than asking students to identify the best design pattern, I might present two plausible solutions and ask:
+
+- Which solution would you choose?
+- What assumptions support your decision?
+- Under what circumstances would you change your decision?
+
+Students could first form their own opinions, discuss them with classmates, and then consult AI for alternative arguments.
+
+AI becomes another participant in the discussion rather than the source of the correct answer.
+
+This also encourages students to recognise that many engineering problems do not have a single universally correct solution.
+
+A correct answer is valuable, but the reasoning behind it reveals what a student understands.
+
+## 4. Model expert thinking and AI collaboration
+
+*Original principle: Provide models.*
+
+Worked examples and demonstrations remain essential teaching tools. However, in an AI-assisted environment, demonstrating a successful outcome is no longer enough.
+
+Students also need to observe the thinking that produces a trustworthy outcome.
+
+When demonstrating an AI coding agent, I would show how an experienced developer interprets requirements, provides context, examines generated code, questions assumptions and decides whether the implementation is acceptable.
+
+Sometimes the most valuable demonstration is one in which AI gets something wrong.
+
+An agent might generate a solution that passes every existing test but introduces a backward compatibility problem. Explaining why I would reject that change teaches students something that a successful demonstration alone would not.
+
+Show students how experts think, not just what experts produce.
+
+## 5. Guide practice while protecting essential cognitive work
+
+*Original principle: Guide student practice.*
+
+One of the hardest decisions for educators today is determining when students should use AI and when they should work independently.
+
+I do not think a universal rule is particularly helpful. The appropriate use of AI depends on what students are supposed to learn.
+
+| Learning objective | What AI could support | What students should retain |
+|---|---|---|
+| Programming fundamentals | Explaining error messages | Writing and tracing basic code |
+| Software architecture | Generating design alternatives | Making and justifying design decisions |
+| Software testing | Suggesting additional test cases | Understanding what the tests verify |
+| Machine learning | Generating plotting code | Interpreting experimental results |
+| AI-assisted development | Implementing features | Directing and verifying the implementation |
+
+If students are learning Python fundamentals, asking AI to write all their Python code defeats much of the purpose of the exercise.
+
+However, if they are learning software architecture, automating some routine implementation work may allow them to spend more time on architectural decisions.
+
+AI should not replace the cognitive activity that students are currently learning to perform.
+
+## 6. Verify understanding beyond AI-generated outputs
+
+*Original principle: Check for student understanding.*
+
+Imagine two students submitting equally impressive software applications.
+
+One understands the architecture, implementation and limitations of the application. The other has accepted most of an AI agent's suggestions without examining them closely.
+
+Their submissions may look remarkably similar.
+
+This is why educators need additional ways to assess understanding. After an AI-assisted exercise, students could be asked to explain a selected function, predict the consequences of a changed requirement, identify a defect, or independently solve a related problem.
+
+The purpose is not to catch students using AI. It is to establish whether learning has occurred.
+
+AI-assisted performance and individual understanding are both valuable, but they are not interchangeable.
+
+Assess what students have learned, not only what they have produced.
+
+## 7. Balance successful progress with productive struggle
+
+*Original principle: Obtain a high success rate.*
+
+Rosenshine emphasises helping students achieve a high success rate during guided practice. Students should receive enough instruction and support to make meaningful progress.
+
+AI can contribute significantly to this goal. It can also make success misleading.
+
+A student who immediately asks AI to solve a difficult problem may complete the exercise without engaging in the thinking required to learn from it.
+
+I find it useful to distinguish between two types of struggle.
+
+**Productive struggle** involves reasoning, experimentation, making mistakes and refining understanding.
+
+**Unproductive struggle** involves difficulties that consume time without contributing meaningfully to the learning objective.
+
+For instance, if students are learning machine learning, spending half an hour resolving a Python package installation problem may contribute little to their understanding of the subject. AI can help remove that obstacle.
+
+But if students are learning debugging, some of that struggle may be precisely what they need.
+
+Use AI to remove unnecessary friction, not meaningful intellectual effort.
+
+## 8. Use AI as scaffolding and gradually reduce support
+
+*Original principle: Provide scaffolds for difficult tasks.*
+
+Scaffolding provides temporary support while students develop the ability to perform a task independently.
+
+AI is particularly well suited to providing personalised explanations, examples, hints and feedback. Unlike a lecturer managing a large classroom, an AI assistant can respond to individual questions almost immediately.
+
+However, scaffolding should not become permanent dependence.
+
+A programming exercise could progress through three stages:
+
+1. **High support:** AI provides worked examples and detailed explanations.
+2. **Reduced support:** AI provides hints and feedback rather than complete solutions.
+3. **Independent application:** Students solve a comparable problem using their own knowledge.
+
+For more advanced professional tasks, the final stage may still involve AI. What changes is that students are able to direct the tool without relying on instructional support.
+
+Good scaffolding makes learners more capable, not more dependent.
+
+## 9. Develop both independent and AI-augmented competence
+
+*Original principle: Require and monitor independent practice.*
+
+This is perhaps the principle that requires the most substantial reconsideration.
+
+In professional software engineering, using AI tools is increasingly part of how work gets done. Preparing students for the workplace cannot mean teaching them to solve every problem without assistance.
+
+At the same time, the ability to operate AI tools is not a substitute for domain expertise.
+
+I believe students need two complementary forms of competence.
+
+**Independent competence** is the ability to understand concepts, reason about problems, evaluate evidence and make decisions without depending on AI.
+
+**AI-augmented competence** is the ability to direct AI tools, delegate appropriate tasks, verify results and take responsibility for outcomes.
+
+The balance between these competencies should vary according to the subject and the students' experience.
+
+A beginner learning Java needs substantial independent programming practice. An experienced developer learning agentic software development needs opportunities to orchestrate AI agents and evaluate their work.
+
+Both need to develop judgment.
+
+Prepare students to work effectively with AI without becoming intellectually dependent on it.
+
+## 10. Reinforce learning through spaced review and knowledge transfer
+
+*Original principle: Engage students in weekly and monthly review.*
+
+Learning is not complete when a student successfully finishes an exercise. Knowledge needs to be retained and applied in unfamiliar situations.
+
+AI introduces an additional question: can students transfer what they learned under one level of assistance to another?
+
+Consider a software testing workshop.
+
+During the first session, students use AI to generate unit tests. A week later, they independently examine an unfamiliar test suite and identify missing coverage. In a subsequent session, they review AI-generated tests and challenge the assumptions behind them.
+
+The underlying concepts remain the same, but the context and level of assistance change.
+
+This provides opportunities to reinforce knowledge while revealing whether students can apply it flexibly.
+
+Review should test whether knowledge remains accessible and transferable beyond the original AI-assisted task.
+
+## 11. Teach students to regulate and take responsibility for AI use
+
+This is the additional principle I would introduce.
+
+Rosenshine's original framework focuses on how teachers can help students acquire knowledge and gradually become independent learners.
+
+In an environment where AI assistance is constantly available, students also need to learn how to regulate their own use of that assistance.
+
+I see three essential capabilities:
+
+- **Delegation judgment:** Knowing what to delegate to AI and what to do independently.
+- **Verification judgment:** Knowing how to evaluate AI-generated outputs and recognise their limitations.
+- **Learning self-awareness:** Recognising the difference between what one understands and what one can accomplish with AI assistance.
+
+These capabilities extend beyond the classroom.
+
+A software engineer who accepts AI-generated code remains responsible for its quality, security and maintainability. The same principle applies to many other professions.
+
+Students should begin developing that sense of responsibility during their education.
+
+Knowing when not to use AI is also part of knowing how to use AI well.
+
+## Bringing the eleven principles together
+
+Although these eleven principles address different instructional practices, I see them as part of four broader responsibilities for educators.
+
+| Instructional responsibility | Supporting principles |
+|---|---|
+| **Build understanding** | Retrieval, small steps, questioning and expert modelling |
+| **Guide AI collaboration** | Guided practice, productive struggle and adaptive scaffolding |
+| **Verify learning** | Checking understanding, independent competence and knowledge transfer |
+| **Develop learner autonomy** | Self-regulation, responsible delegation and verification |
+
+These responsibilities form a continuous learning cycle rather than a rigid teaching sequence.
+
+For example, in a class on AI-assisted code review, I could begin with a short review of software quality principles, demonstrate how I examine an AI-generated change, ask students to review a change independently, and then introduce an AI reviewer.
+
+Students would compare their findings with those of the AI, discuss disagreements with their classmates, and justify their final decisions.
+
+Finally, I could introduce a different scenario and ask students to evaluate it independently.
+
+Within a single lesson, AI serves several roles: a source of feedback, a collaborator and an object of critical evaluation. But the students remain responsible for their reasoning and decisions.
+
+## What has changed, and what has not?
+
+Looking across these eleven principles, I find that the cognitive foundations of effective instruction have changed surprisingly little.
+
+Students still need foundational knowledge. They still benefit from worked examples, guided practice, feedback, retrieval and repeated application. They still need opportunities to make mistakes and learn from them.
+
+What has changed is the availability of intellectual assistance.
+
+Students no longer need to wait for a lecturer, consult a textbook or ask a classmate when they encounter a difficult problem. They can delegate much of the problem to AI and receive a plausible solution within seconds.
+
+This creates an opportunity to make learning more personalised, accessible and ambitious. It also creates a risk that students become increasingly capable of completing tasks without developing corresponding knowledge and judgment.
+
+The eleven principles presented here are a proposed adaptation of Rosenshine's work, not a new empirically validated instructional framework. I would like to explore their effectiveness through classroom experimentation, particularly by examining students' independent understanding, AI-assisted performance and longer-term knowledge retention.
+
+For me, the central question is not whether AI should be allowed in the classroom. It is what intellectual work students should still be doing when AI is available.
+
+Perhaps the most useful principle for educators in the AI era is this:
+
+**Use AI to extend what students can accomplish, without allowing it to replace what students need to learn.**
+
+---
+
+*Reference*
+
+Rosenshine, B. (2012). Principles of instruction: Research-based strategies that all teachers should know. *American Educator, 36*(1), 12–19, 39. [Read the original article](https://www.aft.org/sites/default/files/Rosenshine.pdf).
