@@ -5,6 +5,7 @@ listing:
     - posts
     - "notes/*.qmd"
     - "notes/*.md"
+    - "teaching/**/*.qmd"
   type: default
   sort: "date desc"
   max-items: 4
