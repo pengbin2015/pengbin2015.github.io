@@ -1,4 +1,68 @@
 ---
-title: "Research"
-description: "Research writing, reading notes, and academic work."
+title: "Research Collaboration: How Software Teams Work with Coding Agents"
+description: "I am looking for software teams that use AI coding agents in real projects to take part in a study of how teams assign, review and integrate agent-generated work."
 ---
+
+AI coding agents can now implement features, fix bugs, write tests and open pull requests. Many teams are trying them. Fewer teams have worked out how agents fit into the way the whole team plans, reviews and delivers software.
+
+I am looking for software teams that already use coding agents to take part in my research on one question:
+
+**How can software teams work effectively with coding agents while keeping control over quality and delivery?**
+
+## Why this matters
+
+Coding agents can make individual tasks faster. That does not automatically make the team faster.
+
+Agent-generated changes still have to be reviewed, tested, merged and maintained by people. That work often moves to other team members or builds up in the review queue.
+
+The study looks at five areas:
+
+- **Assigning work:** Which tasks do developers give to agents, and which do they keep? Who is responsible for a change once an agent has written it?
+- **Review and verification:** How do reviewers check agent-generated pull requests? When does review become a bottleneck?
+- **Time saved and time added:** Where do agents save time? Where do they create extra work, such as reviewing, correcting or coordinating changes?
+- **Maintaining the code later:** When agent-written code needs to be changed or fixed months later, who on the team understands it? How do they find out what they need to know?
+- **Delivery:** How do agents change the way the team plans, builds, reviews and releases software?
+
+These questions matter most when several developers and agents work on the same codebase.
+
+## What taking part involves
+
+Taking part can be as short as a one-hour interview or as long as six months or more of follow-up. I am working with several organisations, so each one can choose what fits its schedule. I combine the findings across organisations at the end.
+
+**Short: interviews of about one hour.** I talk with a developer, tech lead or engineering manager about their recent work with coding agents. Interviews can be online or in person. One person or several people from your organisation can take part. Participants may walk me through an example they choose, such as an agent-generated pull request or a review discussion. They decide what to show.
+
+**Long: following a team over six months or more.** I follow a team as it works with coding agents. This includes repeated interviews and walkthroughs over the period. It may also include a look at selected development records, such as pull requests, review comments and task tickets. What I see, and in what form, is agreed with your organisation in advance. This shows how the team's practices change over time, and what happens when agent-written code later needs to be maintained.
+
+Anything in between is also possible. We can agree on the scope and timing in a short first conversation.
+
+## How your information is protected
+
+- Participation is voluntary. Individuals and organisations can withdraw at any time.
+- Every participant is told how their information will be used and gives informed consent before taking part.
+- I do not need access to your source code repositories or confidential business information. Anything beyond interviews is agreed with you in writing first.
+- Organisations and individuals are not named in any publication unless they choose to be.
+- What individual participants tell me is not passed to their managers in a form that identifies them.
+
+## What your team gets
+
+- **A summary for your team.** At the end of your participation, I can share a short summary or run a feedback session on what I observed: where agents save time, where they add work, and where review or handoffs slow the team down.
+- **A view across teams.** Once the study is complete, I can share anonymised patterns from the participating organisations.
+- **An outside perspective.** The study looks at team practices. It does not evaluate or rank individual developers.
+
+The goal is not to increase the amount of code that AI generates. It is to understand how teams deliver software well when developers and coding agents work together.
+
+## Who can take part
+
+- Software teams that use coding agents on real projects. By coding agents, I mean tools that carry out multi-step tasks, such as implementing a change or opening a pull request, not only code completion. Examples include Claude Code, GitHub Copilot coding agent, Cursor and OpenAI Codex.
+- Pilots and early experiments are welcome. You do not need a mature AI adoption programme.
+- Teams in Singapore or elsewhere. Interviews can take place online.
+
+## Get in touch
+
+[Message me on LinkedIn](https://www.linkedin.com/in/bin-peng-4842065) with a few lines about your team:
+
+- which coding agents you use, and for how long;
+- roughly how many developers use them;
+- the main challenges you are seeing.
+
+Please do not include source code, internal metrics or other sensitive information in your first message. Any participation would be discussed and agreed separately.
