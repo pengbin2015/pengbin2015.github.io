@@ -2,6 +2,8 @@
 title: "Teaching with Memorable Communication"
 date: 2026-11-25
 description: "Teaching notes on using What? So What? Now What?, vocal variety, varied evidence, visuals, and analogies to help students understand and remember."
+aliases:
+  - /notes/2026-11-25-teaching-with-memorable-communication.html
 categories:
   - Teaching
   - Communication
