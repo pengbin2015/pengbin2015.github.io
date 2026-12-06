@@ -3,6 +3,8 @@ title: "Research Collaboration: How Software Teams Work with Coding Agents"
 description: "I am looking for software teams that use AI coding agents in real projects to take part in a study of how teams assign, review and integrate agent-generated work."
 ---
 
+Research into how people and AI work together is gaining attention at leading universities. Initiatives such as [Stanford's Human-Centered AI](https://hai.stanford.edu/), [Carnegie Mellon's Human+AI Design Initiative](https://engineering.cmu.edu/human-ai-design/research/index.html), and [MIT's research on AI for software engineering](https://computing.mit.edu/news/can-ai-really-code-study-maps-the-roadblocks-to-autonomous-software-engineering/) are examining how AI changes human work, collaboration, and engineering practices. My research explores this broader challenge in the context of modern software engineering, with a particular interest in how humans and AI work together in real-world software development.
+
 AI coding agents can now implement features, fix bugs, write tests and open pull requests. Many teams are trying them. Fewer teams have worked out how agents fit into the way the whole team plans, reviews and delivers software.
 
 I am looking for software teams that already use coding agents to take part in my research on one question:
@@ -13,17 +15,17 @@ I am looking for software teams that already use coding agents to take part in m
 
 Coding agents can make individual tasks faster. That does not automatically make the team faster.
 
-Agent-generated changes still have to be reviewed, tested, merged and maintained by people. That work often moves to other team members or builds up in the review queue.
+As AI becomes more involved in software development, teams need to reconsider how they work, collaborate and deliver software. Understanding these changes is important for organisations seeking to benefit from AI while maintaining effective engineering practices.
 
-The study looks at five areas:
+My research explores several interconnected areas:
 
-- **Assigning work:** Which tasks do developers give to agents, and which do they keep? Who is responsible for a change once an agent has written it?
-- **Review and verification:** How do reviewers check agent-generated pull requests? When does review become a bottleneck?
-- **Time saved and time added:** Where do agents save time? Where do they create extra work, such as reviewing, correcting or coordinating changes?
-- **Maintaining the code later:** When agent-written code needs to be changed or fixed months later, who on the team understands it? How do they find out what they need to know?
-- **Delivery:** How do agents change the way the team plans, builds, reviews and releases software?
+- **Human–AI collaboration:** How developers and AI agents work together in software development.
+- **Software engineering practices:** How development teams adapt their practices and workflows as AI becomes part of their everyday work.
+- **Developer and team productivity:** How AI influences individual and collective effectiveness.
+- **Software quality and sustainability:** How teams maintain quality as AI takes on a greater role in software development.
+- **Organisational adoption:** How software teams and organisations adapt to AI-enabled software engineering.
 
-These questions matter most when several developers and agents work on the same codebase.
+By studying these areas in real-world settings, I hope to develop a better understanding of how software teams can benefit from AI in practice.
 
 ## What taking part involves
 
